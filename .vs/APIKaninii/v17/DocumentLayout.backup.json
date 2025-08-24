@@ -1,0 +1,922 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\models\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\models\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\auth\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\auth\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\controllers\\campaignscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\controllers\\campaignscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\controllers\\beneficiariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\controllers\\beneficiariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\controllers\\donorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\controllers\\donorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\controllers\\donationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\controllers\\donationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\controllers\\campaignscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\controllers\\campaignscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\controllers\\beneficiariescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\controllers\\beneficiariescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\repositories\\campaignrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\repositories\\campaignrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\helpers\\testhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\helpers\\testhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\repositories\\donorrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\repositories\\donorrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\repositories\\donationrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\repositories\\donationrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\repositories\\beneficiaryrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\repositories\\beneficiaryrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\apikaninii.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\apikaninii.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\services\\beneficiaryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\services\\beneficiaryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\idonorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\idonorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\donationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\donationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\idonationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\idonationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\services\\ibeneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\services\\ibeneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\beneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\beneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\idonorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\idonorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\donationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\donationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\idonationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\idonationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\campaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\campaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\icampaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\icampaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\ibeneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\ibeneficiaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\data\\charitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\data\\charitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii.tests\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CB4DED8-9172-4911-B3E6-A40CCDA3A937}|APIKaninii.Tests\\APIKaninii.Tests.csproj|solutionrelative:apikaninii.tests\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\apikaninii.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\apikaninii.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\dtos\\campaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\dtos\\campaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\dtos\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\dtos\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\dtos\\donationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\dtos\\donationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\models\\campaign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\models\\campaign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|c:\\users\\lenovo\\source\\repos\\apikaninii\\apikaninii\\migrations\\20250822170738_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{992937DC-8E28-4670-B812-328210647819}|APIKaninii\\APIKaninii.csproj|solutionrelative:apikaninii\\migrations\\20250822170738_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Program.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Program.cs",
+              "RelativeToolTip": "APIKaninii\\Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:05:07.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "APIKaninii\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:40:02.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\appsettings.json",
+              "RelativeDocumentMoniker": "APIKaninii\\appsettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\appsettings.json",
+              "RelativeToolTip": "APIKaninii\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-22T17:05:34.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\Auth\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\Auth\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\Auth\\JwtTokenService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\Auth\\JwtTokenService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:36:09.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\Auth\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\Auth\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\Auth\\IJwtTokenService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\Auth\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:35:46.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Models\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "APIKaninii\\Models\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:37:07.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CampaignsController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\CampaignsController.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Controllers\\CampaignsController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\CampaignsController.cs",
+              "RelativeToolTip": "APIKaninii\\Controllers\\CampaignsController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAUwFAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:40:36.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BeneficiariesController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\BeneficiariesController.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Controllers\\BeneficiariesController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\BeneficiariesController.cs",
+              "RelativeToolTip": "APIKaninii\\Controllers\\BeneficiariesController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAswEQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:41:53.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonorsController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\DonorsController.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Controllers\\DonorsController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\DonorsController.cs",
+              "RelativeToolTip": "APIKaninii\\Controllers\\DonorsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:41:21.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonationsController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\DonationsController.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Controllers\\DonationsController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\DonationsController.cs",
+              "RelativeToolTip": "APIKaninii\\Controllers\\DonationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:40:59.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CampaignsControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Controllers\\CampaignsControllerTests.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Controllers\\CampaignsControllerTests.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Controllers\\CampaignsControllerTests.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Controllers\\CampaignsControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:47:18.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TestHelper.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Helpers\\TestHelper.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Helpers\\TestHelper.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Helpers\\TestHelper.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Helpers\\TestHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:35:24.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CampaignRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\CampaignRepositoryTests.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Repositories\\CampaignRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\CampaignRepositoryTests.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Repositories\\CampaignRepositoryTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:10:58.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BeneficiariesControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Controllers\\BeneficiariesControllerTests.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Controllers\\BeneficiariesControllerTests.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Controllers\\BeneficiariesControllerTests.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Controllers\\BeneficiariesControllerTests.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAuwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:45:06.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DonorRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\DonorRepositoryTests.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Repositories\\DonorRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\DonorRepositoryTests.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Repositories\\DonorRepositoryTests.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:13:53.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DonationRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\DonationRepositoryTests.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Repositories\\DonationRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\DonationRepositoryTests.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Repositories\\DonationRepositoryTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:13:26.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BeneficiaryRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\BeneficiaryRepositoryTests.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Repositories\\BeneficiaryRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Repositories\\BeneficiaryRepositoryTests.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Repositories\\BeneficiaryRepositoryTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T11:21:19.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "APIKaninii.Tests",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\APIKaninii.Tests.csproj",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\APIKaninii.Tests.csproj",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\APIKaninii.Tests.csproj",
+              "RelativeToolTip": "APIKaninii.Tests\\APIKaninii.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T10:59:41.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BeneficiaryServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Services\\BeneficiaryServiceTests.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Services\\BeneficiaryServiceTests.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Services\\BeneficiaryServiceTests.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Services\\BeneficiaryServiceTests.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwDUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T11:21:49.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DonorService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\DonorService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\DonorService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\DonorService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\DonorService.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAkwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:26:01.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IDonorService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\IDonorService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\IDonorService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\IDonorService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\IDonorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:32:24.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DonationService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\DonationService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\DonationService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\DonationService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\DonationService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAkwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:26:26.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDonationService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\IDonationService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\IDonationService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\IDonationService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\IDonationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:32:44.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CampaignService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\CampaignService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\CampaignService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\CampaignService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\CampaignService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAA5wHoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:25:00.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICampaignService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\ICampaignService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\ICampaignService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\ICampaignService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\ICampaignService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:31:58.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BeneficiaryService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\BeneficiaryService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\BeneficiaryService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\BeneficiaryService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\BeneficiaryService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAkwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:26:47.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IBeneficiaryService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\IBeneficiaryService.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Services\\IBeneficiaryService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Services\\IBeneficiaryService.cs",
+              "RelativeToolTip": "APIKaninii\\Services\\IBeneficiaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:33:04.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:27:52.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BeneficiaryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\BeneficiaryRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\BeneficiaryRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\BeneficiaryRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\BeneficiaryRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:52:54.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DonorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\DonorRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\DonorRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\DonorRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\DonorRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:51:24.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IDonorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IDonorRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\IDonorRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IDonorRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\IDonorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:30:27.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DonationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\DonationRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\DonationRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\DonationRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\DonationRepository.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:52:19.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IDonationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IDonationRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\IDonationRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IDonationRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\IDonationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:30:48.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CampaignRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\CampaignRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\CampaignRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\CampaignRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\CampaignRepository.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:48:00.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Donation.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Donation.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Models\\Donation.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Donation.cs",
+              "RelativeToolTip": "APIKaninii\\Models\\Donation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:02:36.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ICampaignRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\ICampaignRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\ICampaignRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\ICampaignRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\ICampaignRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:30:03.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IBeneficiaryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IBeneficiaryRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\IBeneficiaryRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\IBeneficiaryRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\IBeneficiaryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:31:09.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CharityDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Data\\CharityDbContext.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Data\\CharityDbContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Data\\CharityDbContext.cs",
+              "RelativeToolTip": "APIKaninii\\Data\\CharityDbContext.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAswIwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:03:56.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "APIKaninii\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:14:05.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\appsettings.json",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\appsettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\appsettings.json",
+              "RelativeToolTip": "APIKaninii.Tests\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-24T11:34:10.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Program.cs",
+              "RelativeDocumentMoniker": "APIKaninii.Tests\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii.Tests\\Program.cs",
+              "RelativeToolTip": "APIKaninii.Tests\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T11:34:05.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "APIKaninii\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:13:21.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CampaignDto.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\CampaignDto.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\DTOs\\CampaignDto.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\CampaignDto.cs",
+              "RelativeToolTip": "APIKaninii\\DTOs\\CampaignDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:14:58.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "APIKaninii.csproj",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\APIKaninii.csproj",
+              "RelativeDocumentMoniker": "APIKaninii\\APIKaninii.csproj",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\APIKaninii.csproj",
+              "RelativeToolTip": "APIKaninii\\APIKaninii.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-23T09:27:13.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "APIKaninii\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:28:14.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TokenResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\TokenResponseDto.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\DTOs\\TokenResponseDto.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\TokenResponseDto.cs",
+              "RelativeToolTip": "APIKaninii\\DTOs\\TokenResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:14:34.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "APIKaninii\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAwwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:47:40.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Donor.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Donor.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Models\\Donor.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Donor.cs",
+              "RelativeToolTip": "APIKaninii\\Models\\Donor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:01:09.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "APIKaninii\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:13:44.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DonationDto.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\DonationDto.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\DTOs\\DonationDto.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\DTOs\\DonationDto.cs",
+              "RelativeToolTip": "APIKaninii\\DTOs\\DonationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:15:57.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Campaign.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Campaign.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Models\\Campaign.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Campaign.cs",
+              "RelativeToolTip": "APIKaninii\\Models\\Campaign.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:01:39.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Beneficiary.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Beneficiary.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Models\\Beneficiary.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Models\\Beneficiary.cs",
+              "RelativeToolTip": "APIKaninii\\Models\\Beneficiary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:02:08.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20250822170738_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Migrations\\20250822170738_InitialCreate.cs",
+              "RelativeDocumentMoniker": "APIKaninii\\Migrations\\20250822170738_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Source\\Repos\\APIKaninii\\APIKaninii\\Migrations\\20250822170738_InitialCreate.cs",
+              "RelativeToolTip": "APIKaninii\\Migrations\\20250822170738_InitialCreate.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:07:38.947Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

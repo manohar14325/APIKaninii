@@ -1,0 +1,6 @@
+@APIKaninii_HostAddress = http://localhost:5139
+
+GET {{APIKaninii_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
